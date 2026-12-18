@@ -1,0 +1,26 @@
+[
+  {
+    "id": "post-1",
+    "title": "Setting up my personal archive",
+    "date": "2026-12-18",
+    "tag": "Updates",
+    "image": "assets/covers/post-update.png",
+    "body": "Moved my notes and digital files into a simple static page so I can keep everything in one place."
+  },
+  {
+    "id": "post-2",
+    "title": "Weekend wallpaper batch",
+    "date": "2026-12-14",
+    "tag": "Art",
+    "image": "assets/covers/post-art.png",
+    "body": "Tried out a muted blue and slate palette for desktop backgrounds."
+  },
+  {
+    "id": "post-3",
+    "title": "Checklist template notes",
+    "date": "2026-12-10",
+    "tag": "Templates",
+    "image": "",
+    "body": "Refined my lightweight project checklist JSON structure for future side projects."
+  }
+]
