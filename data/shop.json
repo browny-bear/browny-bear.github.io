@@ -1,0 +1,29 @@
+[
+  {
+    "id": "item-1",
+    "title": "Minimal Desktop Wallpaper Pack",
+    "label": "Free Download",
+    "format": "ZIP · 4 PNGs",
+    "image": "assets/covers/wallpaper-pack.png",
+    "description": "Four 1920x1080 abstract wallpapers in calm neutral tones.",
+    "fileUrl": "downloads/minimal-wallpapers.zip"
+  },
+  {
+    "id": "item-2",
+    "title": "Project Planning Markdown Starter",
+    "label": "Personal Kit",
+    "format": "MD · 1 File",
+    "image": "assets/covers/md-starter.png",
+    "description": "Simple template for tracking milestones, tasks, and notes.",
+    "fileUrl": "downloads/project-starter.md"
+  },
+  {
+    "id": "item-3",
+    "title": "Color Palette Swatch Sheet",
+    "label": "Free Download",
+    "format": "PNG · High-Res",
+    "image": "",
+    "description": "Reference sheet of hex codes and contrast pairings for UI mockups.",
+    "fileUrl": "downloads/palette-swatch.png"
+  }
+]
