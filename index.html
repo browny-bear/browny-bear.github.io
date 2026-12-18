@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>browny's archive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="profile-card">
+      <img src="assets/avatar.png" alt="Profile avatar" class="avatar" />
+      <div class="profile-info">
+        <h1>chi</h1>
+        <p class="bio">this is my little space for free things i code! <33</p>
+        <div class="tip-row">
+          <button id="tip-btn" type="button" class="btn primary">Send Personal Tip</button>
+          <span id="tip-count" class="tip-badge">0 personal tips logged</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="Sections">
+      <button type="button" class="tab-btn active" data-tab="posts">posts</button>
+      <button type="button" class="tab-btn" data-tab="shop">digital items</button>
+    </nav>
+
+    <section id="posts-section" class="panel active">
+      <div id="post-filters" class="filters"></div>
+      <div id="posts-list" class="grid"></div>
+    </section>
+
+    <section id="shop-section" class="panel">
+      <div id="shop-list" class="grid"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
