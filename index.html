@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>browny's archive</title>
+  <title>My Personal Creator Hub</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -11,8 +11,8 @@
     <header class="profile-card">
       <img src="assets/avatar.png" alt="Profile avatar" class="avatar" />
       <div class="profile-info">
-        <h1>chi</h1>
-        <p class="bio">this is my little space for free things i code! <33</p>
+        <h1>Your Name / Handle</h1>
+        <p class="bio">Personal archive for posts, sketches, templates, and digital things I make.</p>
         <div class="tip-row">
           <button id="tip-btn" type="button" class="btn primary">Send Personal Tip</button>
           <span id="tip-count" class="tip-badge">0 personal tips logged</span>
@@ -21,8 +21,8 @@
     </header>
 
     <nav class="tabs" aria-label="Sections">
-      <button type="button" class="tab-btn active" data-tab="posts">posts</button>
-      <button type="button" class="tab-btn" data-tab="shop">digital items</button>
+      <button type="button" class="tab-btn active" data-tab="posts">Posts</button>
+      <button type="button" class="tab-btn" data-tab="shop">Digital Items</button>
     </nav>
 
     <section id="posts-section" class="panel active">
@@ -33,21 +33,6 @@
     <section id="shop-section" class="panel">
       <div id="shop-list" class="grid"></div>
     </section>
-  </div>
-  <div id="item-modal" class="modal" aria-hidden="true">
-    <div class="modal-backdrop" id="modal-backdrop"></div>
-    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button id="modal-close" type="button" class="modal-close" aria-label="Close details">✕</button>
-      <img id="modal-image" src="" alt="" class="modal-image" />
-      <div class="modal-body">
-        <div id="modal-meta" class="card-meta"></div>
-        <h2 id="modal-title"></h2>
-        <p id="modal-description"></p>
-        <div class="modal-actions">
-          <a id="modal-download" class="btn primary download-btn" href="#" download>Download File</a>
-        </div>
-      </div>
-    </div>
   </div>
 
   <script src="app.js"></script>
