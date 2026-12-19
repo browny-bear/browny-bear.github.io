@@ -97,8 +97,9 @@ function renderShopItems(items) {
   shopEl.innerHTML = "";
 
   items.forEach((item) => {
-    const card = document.createElement("article");
-    card.className = "card";
+    const card = document.createElement("a");
+    card.className = "card card-link";
+    card.href = `item.html?id=${encodeURIComponent(item.id)}`;
 
     const imageHtml = item.image
       ? `<img src="${item.image}" alt="${item.title}" />`
@@ -111,10 +112,11 @@ function renderShopItems(items) {
         <h3>${item.title}</h3>
         <p>${item.description}</p>
         <div class="card-footer">
-          <a class="download-link" href="${item.fileUrl}" download>Get File</a>
+          <span class="download-link">Open Page →</span>
         </div>
       </div>
     `;
+
     shopEl.appendChild(card);
   });
 }
